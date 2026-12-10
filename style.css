@@ -1,0 +1,135 @@
+/* 昔のサイト特有のタイル状背景とMS Pゴシック指定 */
+body {
+    background-color: #e0ffff;
+    background-image: radial-gradient(#87cefa 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    color: #000080;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 全体の枠（昔ながらの固定幅・二重線） */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 4px double #0000ff;
+    padding: 15px;
+    box-shadow: 5px 5px 0px #888888;
+}
+
+/* 流れる文字の装飾 */
+.welcome-marquee {
+    background-color: #ffff00;
+    color: #ff0000;
+    font-weight: bold;
+    padding: 5px;
+    border: 1px dashed #ff0000;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px 0px #ffb6c1;
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+/* アクセスカウンター風デザイン */
+.counter-box {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.counter-num {
+    background-color: #000000;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    padding: 2px 6px;
+    border: 2px inset #808080;
+    letter-spacing: 2px;
+}
+
+/* レインボーの区切り線 */
+.rainbow-hr {
+    height: 4px;
+    border: none;
+    background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+    margin: 20px 0;
+}
+
+.intro-text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 自己紹介テーブル（立体感のある昔のborder属性風） */
+.profile-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: separate;
+    border-spacing: 2px;
+    border: 3px outset #808080;
+    background-color: #f0f8ff;
+}
+
+.profile-table th,
+.profile-table td {
+    border: 2px inset #808080;
+    padding: 8px 12px;
+    text-align: left;
+    font-size: 15px;
+}
+
+.profile-table .table-title {
+    background-color: #4169e1;
+    color: #ffffff;
+    text-align: center;
+    font-size: 16px;
+}
+
+.profile-table th {
+    background-color: #b0e0e6;
+    width: 30%;
+    color: #000080;
+}
+
+.profile-table td {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* ボタンと占いエリア */
+.button-area {
+    margin: 25px 0 15px;
+}
+
+button {
+    background-color: #ffcc00;
+    border: 3px outset #ff9900;
+    padding: 6px 15px;
+    font-family: "MS PGothic", sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    color: #800000;
+}
+
+button:active {
+    border: 3px inset #ff9900;
+}
+
+#omikuji-result {
+    font-weight: bold;
+    color: #ff0000;
+    margin-top: 10px;
+    min-height: 1.2em;
+}
+
+footer {
+    font-size: 12px;
+    color: #666666;
+}

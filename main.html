@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★☆ 私のホームページへようこそ！ ☆★</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 流れる文字（当時の定番） -->
+        <marquee behavior="scroll" direction="left" class="welcome-marquee">
+            ★☆ ようこそ！ゆっくりしていってね！！キリ番踏み逃げ厳禁！！ ☆★
+        </marquee>
+
+        <header>
+            <h1>☆ 自己紹介のページ ☆</h1>
+            <!-- アクセスカウンター風 -->
+            <div class="counter-box">
+                あなたは <span id="counter" class="counter-num">000001</span> 人目のお客様です！
+            </div>
+        </header>
+
+        <hr class="rainbow-hr">
+
+        <main>
+            <p class="intro-text">
+                はじめまして！管理人のホームページへようこそ。<br>
+                まだ工事中のところも多いですが、見ていってください♪
+            </p>
+
+            <!-- 自己紹介テーブル -->
+            <table class="profile-table">
+                <tr>
+                    <th colspan="2" class="table-title">◆ 管理人プロフィール ◆</th>
+                </tr>
+                <tr>
+    <th>名前</th>
+    <td>
+        <ruby>山田<rt>やまだ</rt></ruby> <ruby>太郎<rt>たろう</rt></ruby>
+    </td>
+</tr>
+                <tr>
+                    <th>出身地</th>
+                    <td>（島根県　益田市）</td>
+                </tr>
+                <tr>
+                    <th>大学</th>
+                    <td>（広島工業大学）</td>
+                </tr>
+                <tr>
+                    <th>専攻</th>
+                    <td>（工学部 建築工学科）</td>
+                </tr>
+                <tr>
+                    <th>サークル</th>
+                    <td>（ワンダーフォーゲル部）</td>
+                </tr>
+                <tr>
+                    <th>趣味</th>
+                    <td>（旅行、Youtube観る）</td>
+                </tr>
+                <tr>
+                    <th>資格</th>
+                    <td>（TOEIC 500点）</td>
+                </tr>
+                <tr>
+                    <th>目標</th>
+                    <td>（一級建築士合格）</td>
+                </tr>
+            </table>
+
+            <!-- ちょっとした遊び心ボタン -->
+            <div class="button-area">
+                <button id="omikuji-btn">★ 今日の運勢を占う ★</button>
+                <p id="omikuji-result"></p>
+            </div>
+        </main>
+
+        <hr class="rainbow-hr">
+
+        <footer>
+            <p>※当サイトはリンクフリーです！</p>
+            <p>Copyright (C) 2026 管理人 All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
